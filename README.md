@@ -13,13 +13,11 @@ Luego abre http://localhost:5173
 
 ## Instalar en el iPhone
 
-Para usarla en el móvil tiene que estar publicada en una dirección HTTPS. La forma más fácil y gratis:
+Publicada en GitHub Pages: https://montalvosanchezdavid-pixel.github.io/fitracker/
 
-1. Entra en https://app.netlify.com/drop (cuenta gratuita).
-2. Arrastra la carpeta `fitracker` entera.
-3. Abre la URL que te da en **Safari** en el iPhone → Compartir → **Añadir a pantalla de inicio**.
+Ábrela en **Safari** en el iPhone → Compartir → **Añadir a pantalla de inicio**.
 
-Cuando cambie el código, vuelve a arrastrar la carpeta al mismo sitio en Netlify y la app se actualiza sola.
+Para actualizarla basta con hacer `git push` a `main`: GitHub Pages la vuelve a publicar en un minuto y la app se actualiza sola al abrirla.
 
 ## Pasos del Mi Watch
 
